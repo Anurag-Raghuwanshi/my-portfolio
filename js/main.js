@@ -200,8 +200,7 @@ document.addEventListener('DOMContentLoaded', () => {
         { key: 'User Experience', val: 'Mobile-Optimized Responsive Views' }
       ],
       links: [
-        { text: 'View on GitHub', href: 'https://github.com/Anurag-Raghuwanshi', isPrimary: true },
-        { text: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/anurag-raghuwanshi-dev', isPrimary: false }
+        { text: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/anurag-raghuwanshi-dev', isPrimary: true }
       ]
     },
     'modal-meet': {
