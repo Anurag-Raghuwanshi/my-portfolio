@@ -190,13 +190,13 @@ document.addEventListener('DOMContentLoaded', () => {
       ]
     },
     'modal-restaurant': {
-      tag: 'Full-Stack Web App • MERN',
+      tag: 'Full-Stack Web App • Node.js',
       title: 'Restaurant Management Application',
-      description: 'A full-stack restaurant management application with advanced search filters, star ratings, and community review functionality. Uses MongoDB to manage restaurant details, customer reviews, and user activity data efficiently with an intuitive, responsive UI.',
+      description: 'A full-stack restaurant management application with advanced search filters, star ratings, and community review functionality. Uses SQLite to manage restaurant details, customer reviews, and user activity data efficiently with an intuitive, responsive UI.',
       specs: [
-        { key: 'Tech Stack', val: 'React.js, Node.js, Express.js, MongoDB' },
+        { key: 'Tech Stack', val: 'HTML, CSS, JavaScript, Node.js, Express.js, SQLite' },
         { key: 'Core Features', val: 'Dynamic Search Filters, Ratings & Reviews' },
-        { key: 'Database', val: 'MongoDB Aggregations & Query Indexing' },
+        { key: 'Database', val: 'SQLite with SQL Queries' },
         { key: 'User Experience', val: 'Mobile-Optimized Responsive Views' }
       ],
       links: [
@@ -209,7 +209,7 @@ document.addEventListener('DOMContentLoaded', () => {
       title: 'Meet-on-Track: Railway Meet-Point Finder',
       description: 'A web app that finds the station where two travellers on different trains can meet. It searches across 5,190 Indian trains, shows live train status, lets users share journeys, and sets automatic station and leave-home alarms. It installs as a Progressive Web App and works in English and Hindi.',
       specs: [
-        { key: 'Tech Stack', val: 'Node.js, Express.js, SQLite, JavaScript' },
+        { key: 'Tech Stack', val: 'HTML, CSS, JavaScript, Node.js, Express.js, SQLite' },
         { key: 'Data', val: '5,190 Indian Trains' },
         { key: 'Key Features', val: 'Meet-Point Search, Live Status, Journey Sharing, Alarms' },
         { key: 'Platform', val: 'Installable PWA • English & Hindi' }
