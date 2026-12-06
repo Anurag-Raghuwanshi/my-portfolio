@@ -1,96 +1,68 @@
-# Anurag Raghuwanshi - UI/UX & Frontend Portfolio
+# Anurag Raghuwanshi | Java & Full-Stack Developer Portfolio
 
-A high-performance, dark-themed portfolio crafted with an **Obsidian Black & Electric Orange** color combination inspired by modern automotive and connected UI/UX telemetry design systems.
+Personal portfolio of **Anurag Raghuwanshi**, a final-year B.Tech CSIT student who builds full-stack web applications with Java, Spring Boot and Node.js.
 
----
-
-## 🎨 Color Palette & Aesthetic
-
-- **Matte Pitch / Deep Obsidian**: `#060608` / `#09090C`
-- **Surface / Slate Cards**: `#111116` / `#181820`
-- **Electric Orange Accent**: `#FF5500` (Glow: `rgba(255, 85, 0, 0.45)`)
-- **Bright Sunset Orange**: `#FF7A1A`
-- **Pure Crisp White**: `#FFFFFF`
-- **Muted Silver/Slate**: `#8E929E` / `#D1D5DB`
+🌐 **Live site:** [anurag-raghuwanshi.github.io/my-portfolio](https://anurag-raghuwanshi.github.io/my-portfolio/)
 
 ---
 
-## 🚀 Key Features
+## ✨ What's Inside
 
-1. **Interactive Hero Section**:
-   - Status badge indicating open availability for freelance and full-time roles.
-   - Dual-tone bold display typography ("UI/UX Case Study Template & Portfolio").
-   - Profile visual showcase featuring Anurag's photo with ambient orange neon halo and floating telemetry badges.
-   - Direct links to LinkedIn and GitHub.
+- **Hero section** with a short intro, skills summary and a downloadable resume
+- **About me** with education, location and what I am looking for
+- **Skills** grouped into languages, backend, frontend, databases and tools
+- **Projects** with filter tabs and a details popup for each project
+- **Resume & credentials** with education, certifications and achievements
+- **Contact section** with LinkedIn, GitHub, email and a contact form with live validation
 
-2. **VIDA V1 Pro Smart EV Companion Spotlight**:
-   - Interactive mobile simulation inspired directly by your reference case study design.
-   - Interactive driving mode switcher (**ECO**, **RIDE**, **SPORT**) that dynamically updates telemetry metrics (Battery %, Engine Health, Estimated KM Range) in real time.
-   - Color system breakdown chips and design rationale.
+---
 
-3. **About Me & Philosophy**:
-   - Story bridging design systems, frontend code, and micro-interactions.
-   - Quick Profile Overview card with location, specialties, and resume contact.
+## 🚀 Featured Projects
 
-4. **Skills & Toolkit**:
-   - Categorized cards for **UI/UX & Product Design**, **Frontend Development**, and **Tools & Collaboration**.
-   - Interactive pill tags with glowing hover states.
+| Project | Description | Stack |
+|---|---|---|
+| [Meet-on-Track](https://github.com/Anurag-Raghuwanshi/Meet-on-Track) | Finds the station where two travellers on different trains can meet, searching across 5,190 Indian trains | HTML, CSS, JavaScript, Node.js, Express.js, SQLite, PWA |
+| Restaurant Management Application | Restaurant management app with search filters, ratings and reviews | HTML, CSS, JavaScript, Node.js, Express.js, SQLite |
 
-5. **Curated Projects & Case Studies**:
-   - Filter tabs: *All Projects*, *UI/UX Design*, *Frontend & Web*, *Mobile Apps*.
-   - Interactive detail modal popups for deep dives into project specifications, tech stacks, and metrics.
+---
 
-6. **Career Experience & Timeline**:
-   - Milestones timeline with glowing orange node markers.
+## 🛠️ Built With
 
-7. **Interactive Contact Section**:
-   - Direct cards for LinkedIn and GitHub.
-   - Interactive contact form with real-time field validation and toast notifications.
+- **HTML5** for the page structure
+- **CSS3** for the dark theme and responsive layout
+- **JavaScript** for project filters, popups and form validation
+- Hosted on **GitHub Pages**
 
 ---
 
 ## 📁 Project Structure
 
 ```text
-anurag-portfolio/
-├── index.html              # Main HTML5 semantic structure
+my-portfolio/
+├── index.html                          # Page content
 ├── css/
-│   └── styles.css          # Dark theme, glassmorphism, responsive styles
+│   └── styles.css                      # Theme and responsive styles
 ├── js/
-│   └── main.js             # Simulator logic, modal dialogs, form validation
+│   └── main.js                         # Filters, popups and form validation
 └── assets/
-    ├── anurag-profile.jpg  # User profile photo
-    └── design-reference.png# Reference design template
+    ├── anurag-profile.jpg              # Profile photo
+    └── Anurag-Raghuwanshi-Resume.pdf   # Latest resume
 ```
 
 ---
 
-## 🌐 Quick Preview & Deployment
+## 💻 Run Locally
 
-### Run Locally:
-You can simply double-click `index.html` to open it in any web browser!
+Open `index.html` in any browser, or start a local server:
 
-Or run a local development server using Node.js:
 ```bash
 npx serve .
 ```
 
-### Deploy to GitHub Pages:
-1. Create a new repository on GitHub (e.g. `anurag-portfolio` or `<your-username>.github.io`).
-2. Push this folder to GitHub:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit - Anurag Raghuwanshi Portfolio"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/<repo-name>.git
-   git push -u origin main
-   ```
-3. In repository Settings > **Pages**, choose the `main` branch and root `/` folder. Your portfolio will be live in seconds!
-
 ---
 
-## 🔗 Connected Profiles
+## 🔗 Connect With Me
 
-- **LinkedIn**: [linkedin.com/in/anurag-raghuwanshi-b587ba33b](https://www.linkedin.com/in/anurag-raghuwanshi-b587ba33b)
-- **GitHub**: [github.com/settings/profile](https://github.com/settings/profile)
+- **LinkedIn:** [linkedin.com/in/anurag-raghuwanshi-dev](https://www.linkedin.com/in/anurag-raghuwanshi-dev)
+- **GitHub:** [github.com/Anurag-Raghuwanshi](https://github.com/Anurag-Raghuwanshi)
+- **Email:** anuragraghuwanshi077@gmail.com
