@@ -171,7 +171,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ],
       links: [
         { text: 'View on GitHub', href: 'https://github.com/Anurag-Raghuwanshi', isPrimary: true },
-        { text: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/anurag-raghuwanshi-b587ba33b', isPrimary: false }
+        { text: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/anurag-raghuwanshi-dev', isPrimary: false }
       ]
     },
     'modal-event': {
@@ -186,13 +186,13 @@ document.addEventListener('DOMContentLoaded', () => {
       ],
       links: [
         { text: 'View on GitHub', href: 'https://github.com/Anurag-Raghuwanshi', isPrimary: true },
-        { text: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/anurag-raghuwanshi-b587ba33b', isPrimary: false }
+        { text: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/anurag-raghuwanshi-dev', isPrimary: false }
       ]
     },
     'modal-restaurant': {
       tag: 'Full-Stack Web App • MERN',
-      title: 'Restaurant Finder & Review System',
-      description: 'A comprehensive restaurant discovery platform equipped with advanced search filters, star ratings, and community review functionality. Uses MongoDB to manage restaurant details, customer reviews, and user activity data efficiently with an intuitive, responsive UI.',
+      title: 'Restaurant Management Application',
+      description: 'A full-stack restaurant management application with advanced search filters, star ratings, and community review functionality. Uses MongoDB to manage restaurant details, customer reviews, and user activity data efficiently with an intuitive, responsive UI.',
       specs: [
         { key: 'Tech Stack', val: 'React.js, Node.js, Express.js, MongoDB' },
         { key: 'Core Features', val: 'Dynamic Search Filters, Ratings & Reviews' },
@@ -201,7 +201,22 @@ document.addEventListener('DOMContentLoaded', () => {
       ],
       links: [
         { text: 'View on GitHub', href: 'https://github.com/Anurag-Raghuwanshi', isPrimary: true },
-        { text: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/anurag-raghuwanshi-b587ba33b', isPrimary: false }
+        { text: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/anurag-raghuwanshi-dev', isPrimary: false }
+      ]
+    },
+    'modal-meet': {
+      tag: 'Main Project • Node.js • PWA',
+      title: 'Meet-on-Track: Railway Meet-Point Finder',
+      description: 'A web app that finds the station where two travellers on different trains can meet. It searches across 5,190 Indian trains, shows live train status, lets users share journeys, and sets automatic station and leave-home alarms. It installs as a Progressive Web App and works in English and Hindi.',
+      specs: [
+        { key: 'Tech Stack', val: 'Node.js, Express.js, SQLite, JavaScript' },
+        { key: 'Data', val: '5,190 Indian Trains' },
+        { key: 'Key Features', val: 'Meet-Point Search, Live Status, Journey Sharing, Alarms' },
+        { key: 'Platform', val: 'Installable PWA • English & Hindi' }
+      ],
+      links: [
+        { text: 'View on GitHub', href: 'https://github.com/Anurag-Raghuwanshi/Meet-on-Track', isPrimary: true },
+        { text: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/anurag-raghuwanshi-dev', isPrimary: false }
       ]
     },
     'modal-ev': {
@@ -216,7 +231,7 @@ document.addEventListener('DOMContentLoaded', () => {
       ],
       links: [
         { text: 'Scroll to Interactive Simulator', href: '#case-study', isPrimary: true },
-        { text: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/anurag-raghuwanshi-b587ba33b', isPrimary: false }
+        { text: 'Connect on LinkedIn', href: 'https://www.linkedin.com/in/anurag-raghuwanshi-dev', isPrimary: false }
       ]
     }
   };
